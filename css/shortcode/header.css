@@ -1,0 +1,700 @@
+/*-----------------------------------------------------------------------------------
+  Template Name: Simply Construction HTML Template.
+  Template URI: #
+  Description: Simply Construction is a unique website template designed in HTML with a simple & beautiful look. There is an excellent solution for creating clean, wonderful and trending material design corporate, corporate any other purposes websites.
+  Author: DevItems
+  Version: 1.0
+-------------------------------------------------------------------------------------*/
+/*
+
+
+    font-family: 'Raleway', sans-serif;
+
+    font-family: 'Open Sans', sans-serif;
+
+
+
+*/
+
+
+/*----------------------------------
+  Header Top Area
+-------------------------------------*/
+
+.heaher__top__left {
+    align-items: center;
+    display: flex;
+    height: 45px;
+}
+
+.header__top__right {
+    align-items: center;
+    display: flex;
+    height: 45px;
+    justify-content: flex-end;
+}
+
+.login-register {
+    display: flex;
+    /* margin-right: 47px; */
+}
+
+.heaher__top__left li {
+    color: #fff;
+    font-size: 15px;
+}
+
+.heaher__top__left li+li {
+    margin-left: 47px;
+}
+
+.heaher__top__left li i {
+    padding-right: 12px;
+}
+
+.login-register li a {
+    font-size: 15px;
+    text-transform: uppercase;
+}
+
+.login-register li.separator {
+    color: #fff;
+    padding: 0 10px;
+}
+
+.heaher__top__btn a {
+    align-items: center;
+    background: #fcc236 none repeat scroll 0 0;
+    color: #fff;
+    display: flex;
+    font-weight: 700;
+    height: 45px;
+    padding: 0 30px;
+    text-transform: uppercase;
+    transition: all 0.4s ease 0s;
+}
+
+.heaher__top__btn a:hover {
+    color: #060606;
+}
+
+
+/*----------------------------------------
+  Menu basic style
+------------------------------------------*/
+
+
+.header {
+    z-index: 10;
+    position: relative;
+}
+
+.main__menu {
+    display: flex;
+    justify-content: center;
+    margin-left: -15px;
+    margin-right: -15px;
+}
+
+.main__menu>li>a {
+    color: #1f2d30;
+    display: block;
+    font-family: Raleway;
+    font-size: 14px;
+    font-weight: 600;
+    height: 130px;
+    line-height: 130px;
+    position: relative;
+    text-transform: uppercase;
+}
+
+.main__menu li {
+    position: relative;
+}
+
+.main__menu>li:hover>a {
+    color: #2f5dde;
+}
+
+.logo a {
+    display: block;
+}
+
+.logo {
+    height: 130px;
+    line-height: 130px;
+}
+
+.main__menu li {
+    padding: 0 15px;
+}
+
+.htc__header__search {
+    align-items: center;
+    display: flex;
+    height: 130px;
+    justify-content: flex-end;
+    position: relative;
+}
+
+.htc__header__search input {
+    -moz-border-bottom-colors: none;
+    -moz-border-left-colors: none;
+    -moz-border-right-colors: none;
+    -moz-border-top-colors: none;
+    background: transparent none repeat scroll 0 0;
+    border-color: currentcolor currentcolor #e1e1e1;
+    border-image: none;
+    border-style: none none solid;
+    border-width: 0 0 1px;
+    color: #bfbfbf;
+    line-height: 25px;
+    padding-bottom: 2px;
+    padding-right: 23px;
+    padding-top: 2px;
+    width: 100%;
+}
+
+.htc__header__search a i {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-53%);
+    transition: 0.4s;
+}
+
+.htc__header__search a i:hover {
+    color: #fcc236;
+}
+
+.htc__header__search i {
+    color: #bfbfbf;
+    font-size: 12px;
+}
+
+.htc__header__search input::-moz-placeholder {
+    color: #bfbfbf !important;
+}
+
+
+/*-----------------------------------------
+  Sticky  For  Header
+-------------------------------------------*/
+
+.sticky__header.scroll-header {
+    animation: 300ms ease-in-out 0s normal none 1 running fadeInDown;
+    background: rgba(255, 255, 255, 0.9) none repeat scroll 0 0;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    left: 0;
+    margin: 0 auto;
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 100%;
+    z-index: 99;
+    padding-bottom: 25px;
+}
+
+.sticky__header.scroll-header .main__menu>li>a {
+    height: 70px;
+    line-height: 70px;
+}
+
+.sticky__header.scroll-header .logo {
+    height: 80px;
+    line-height: 70px;
+}
+
+.sticky__header.scroll-header .logo a img {
+    max-width: 150px;
+}
+
+.sticky__header.scroll-header .htc__header__search {
+    height: 70px;
+}
+
+
+
+
+
+
+.fluid-container.mobile-menu-container {
+    position: relative;
+}
+
+.mobile-logo {
+    align-items: center;
+    display: flex;
+    height: 52px;
+    left: 0;
+    padding-left: 15px;
+    position: absolute;
+    top: 0;
+    z-index: 2147483647;
+}
+
+.mobile-logo img {
+    max-height: 25px;
+}
+
+/*-----------------------------
+  Dropdown Menu
+--------------------------------*/
+.main__menu li.drop {
+    position: relative;
+}
+
+.main__menu li.drop ul.dropdown {
+    background: #ffffff none repeat scroll 0 0;
+    box-shadow: 0 0 0px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.1);
+    left: 0;
+    margin: 0;
+    opacity: 0;
+    padding: 0;
+    position: absolute;
+    top: 120%;
+    transition: all 0.2s ease-in-out 0s;
+    visibility: hidden;
+    width: 240px;
+    z-index: 999;
+}
+
+.main__menu li.drop:hover ul.dropdown {
+    opacity: 1;
+    visibility: visible;
+    top: 100%;
+}
+
+.main__menu ul.dropdown li {
+    border-bottom: 1px solid #f4f4f4;
+    display: block;
+    padding: 0;
+}
+
+.main__menu ul.dropdown li a {
+    background: #ffffff none repeat scroll 0 0;
+    color: #1f2d30;
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 12px 15px;
+    text-align: left;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: all 0.3s ease 0s;
+}
+
+.main__menu li.drop ul.dropdown li:hover>a {
+    background: #fafafa none repeat scroll 0 0;
+    color: #2f5dde;
+}
+
+
+
+
+
+@media (max-width:767px) {
+    .mobile-hide {
+        display: none;
+    }
+
+    .htc__header__top {
+        display: none;
+
+    }
+
+    .image-change {
+
+        padding-left: 10px !important;
+    }
+}
+
+
+.image-change {
+
+    padding-left: 80px
+}
+
+
+.main__menu .drop>a .dropdown-icon {
+    transition: transform 0.3s;
+}
+
+.main__menu .drop:hover>a .dropdown-icon,
+.main__menu .drop:focus-within>a .dropdown-icon {
+    transform: rotate(180deg);
+}
+
+.colors-text {
+    color: #fcc236;
+}
+
+/* Hero Section Styles */
+.hero-section {
+    background: linear-gradient(rgba(26, 54, 93, 0.85), rgba(26, 54, 93, 0.9)),
+        url("../../images/bg/cta.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    /* min-height: 100vh; */
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 2rem;
+}
+
+/* 
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+    font-weight: 300;
+} */
+
+.cta-button {
+    background-color: #fcc236;
+    color: #1a365d;
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 1rem;
+}
+
+.cta-button:hover {
+    background-color: #e6c34d;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    color: #1a365d;
+}
+
+/* Services Section Styles */
+.services-section {
+    padding: 80px 0;
+    background-color: white;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: #1a365d;
+}
+
+.section-title h2 {
+    font-weight: 700;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.section-title h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: #d4af37;
+    border-radius: 2px;
+}
+
+.service-card {
+    background: white;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+    height: 100%;
+    border-top: 4px solid #d4af37;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+}
+
+.service-icon {
+    font-size: 3rem;
+    color: #1a365d;
+    margin-bottom: 20px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    /* .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.2rem;
+    }
+    
+    .service-card {
+        margin-bottom: 20px;
+    } */
+}
+
+/* planing section */
+.work-process-section {
+    padding: 80px 0;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 1200px;
+    display: contents;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 60px;
+    color: var(--primary);
+}
+
+.section-title h2 {
+    font-weight: 700;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 15px;
+    font-size: 2.5rem;
+}
+
+.section-title h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: var(--secondary);
+    border-radius: 2px;
+}
+
+.process-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.process-step {
+    text-align: center;
+    padding: 30px 20px;
+    position: relative;
+    transition: all 0.3s ease;
+    z-index: 2;
+}
+
+.process-step:hover {
+    transform: translateY(-10px);
+}
+
+.step-image {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    border: 4px solid var(--secondary);
+    position: relative;
+    transition: all 0.3s ease;
+    background-color: white;
+}
+
+.step-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.step-number {
+    position: absolute;
+    top: -15px;
+    right: 20px;
+    background: var(--secondary);
+    color: #2f5dde;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.4rem;
+    z-index: 3;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.step-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: var(--primary);
+}
+
+.step-description {
+    color: #000000;
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+/* Arrow Connectors - Fixed */
+.process-connector {
+    position: absolute;
+    top: 80px;
+    right: -30px;
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(to right, #e0e0e0, var(--secondary));
+    z-index: 1;
+}
+
+.process-connector::after {
+    content: '❯❯❯';
+    position: absolute;
+    right: 5px;
+    top: 30px;
+    font-size: 1.5rem;
+    color: var(--secondary);
+    background: white;
+    padding: 0 5px;
+}
+
+/* Alternative arrow style using Font Awesome */
+.arrow-connector {
+    position: absolute;
+    top: 80px;
+    right: -40px;
+    width: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+}
+
+.arrow-connector i {
+    font-size: 2rem;
+    color: var(--secondary);
+    background: white;
+    border-radius: 50%;
+    padding: 5px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+    .step-image {
+        width: 140px;
+        height: 140px;
+    }
+
+    .process-connector {
+        right: -25px;
+        width: 50px;
+    }
+
+    .arrow-connector {
+        right: -30px;
+        width: 60px;
+    }
+}
+
+@media (max-width: 992px) {
+
+    .process-connector,
+    .arrow-connector {
+        display: none;
+    }
+
+    .process-step {
+        margin-bottom: 40px;
+    }
+
+    .step-image {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+@media (max-width: 768px) {
+    .section-title h2 {
+        font-size: 2rem;
+    }
+
+    .step-image {
+        width: 100px;
+        height: 100px;
+    }
+
+    .step-number {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+        top: -10px;
+    }
+
+    .step-title {
+        font-size: 1.3rem;
+    }
+
+    .step-description {
+        font-size: 1rem;
+    }
+
+    .display-mobile {
+        display: none !important;
+        justify-content: center !important;
+    }
+    .paddin-mobile{
+        padding-bottom: 25px;
+    }
+}
+
+@media (max-width: 576px) {
+    body {
+        padding: 10px;
+    }
+
+    .work-process-section {
+        padding: 40px 0;
+    }
+
+    .section-title {
+        margin-bottom: 40px;
+    }
+
+}
+
+.main__menu li .current {
+
+    color: #2f5dde !important;
+}
+
+.display-mobile {
+    display: flex;
+    justify-content: end;
+}
